@@ -4,6 +4,18 @@ AgentsTeam is a local web app for trying out the four interior-design assistants
 
 The app runs on your Windows computer. Projects, task history, events, and approvals are saved in a local SQLite database. Generated files are saved in your local `deliverables` folder.
 
+## See the app
+
+These are screenshots captured from the running application:
+
+<p align="center">
+  <img src="docs/screenshots/mission-control.png" alt="Mission Control: enter a project brief, choose an execution mode, and review the proposed phase plan" width="82%">
+</p>
+
+<p align="center">
+  <img src="docs/screenshots/agent-team.png" alt="Agent Team: the four phase assistants and their current status" width="82%">
+</p>
+
 ## What the four phases do
 
 The assistants are loaded from the Markdown instructions in `info/`:

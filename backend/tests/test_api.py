@@ -16,3 +16,10 @@ def test_agents_match_markdown_registry():
     assert response.status_code == 200
     agents = response.json()
     assert {agent["phase"] for agent in agents} == {"A", "B", "C", "D"}
+    assert {agent["name"] for agent in agents} == {
+        "brief-to-design-analysis",
+        "Space Planning Workflow",
+        "moodboard-prompt-generator",
+        "interior-design-analyzer",
+    }
+    assert all(agent["instructions"] for agent in agents)

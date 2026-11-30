@@ -6,8 +6,10 @@ ROOT = Path(__file__).resolve().parent.parent
 
 
 def read_markdown(filename: str) -> str:
-    path = ROOT / filename
-    return path.read_text(encoding="utf-8") if path.exists() else ""
+    for path in (ROOT / filename, ROOT / "info" / filename):
+        if path.exists():
+            return path.read_text(encoding="utf-8")
+    return ""
 
 
 def parse_agent(filename: str, phase: str) -> dict:
